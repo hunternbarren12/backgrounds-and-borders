@@ -1,0 +1,29 @@
+/* Style for h1 */
+h1 {
+  background-color: lightblue;
+  border: 5px solid navy;
+  padding: 10px;
+}
+
+/* Style for paragraph */
+p {
+  background-color: lightgreen;
+  border: 2px dashed darkgreen;
+  padding: 15px;
+}
+
+/* Style for div */
+div {
+  background-color: pink;
+  border: 10px double purple;
+  margin: 20px 0;
+  padding: 10px;
+}
+
+/* Style for unordered list */
+ul {
+  background-color: lightyellow;
+  border: 3px dotted orange;
+  padding: 20px;
+  list-style-type: disc;
+}
